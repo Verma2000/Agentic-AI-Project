@@ -1,0 +1,2 @@
+{"user_id": 123, "filename": "report.pdf", "timestamp": "2026-12-29T19:27:05.983396Z", "level": "info", "event": "User uploaded a file"}
+{"error": "File not found", "user_id": 123, "timestamp": "2026-12-29T19:27:06.020543Z", "level": "error", "event": "Failed to process PDF"}
